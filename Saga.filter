@@ -84,10 +84,10 @@ Hide
 	BaseType "Lesser Jeweller's Orb"
 	AreaLevel >= 60
 	
-Hide
-	Class Currency
-	BaseType "Greater Jeweller's Orb"
-	AreaLevel >= 65
+#Hide
+#	Class Currency
+#	BaseType "Greater Jeweller's Orb"
+#	AreaLevel >= 75
 	
 Show
 	Class Currency
@@ -284,6 +284,7 @@ Show
 	SetTextColor 43 189 212
 	SetBorderColor 43 189 212 150
 
+
 #Highlight Exceptional Bases
 Show
 	Corrupted False
@@ -417,7 +418,8 @@ Show
 	MinimapIcon 1 Blue Hexagon
 	
 Show
-	BaseType "Artifact" "Exotic Coinage"
+	Class "Currency"
+	BaseType "Artifact" "Exotic Coinage" "Alloy"
 	SetFontSize 40
 	SetTextColor 45 180 215
 	SetBorderColor 45 180 215 150
@@ -511,11 +513,11 @@ Show
 	SetTextColor 214 169 45
 	SetBorderColor 153 124 44
 	SetFontSize 40
-
+	
 Show
 	Rarity Magic Rare
 	UnidentifiedItemTier >= 5
-	AreaLevel <= 75
+	#AreaLevel <= 75
 	SetFontSize 40
 	SetTextColor 232 226 160
 	SetBorderColor 232 226 160 140
@@ -533,17 +535,17 @@ Show
 
 #Highlight specific
 Show
-	BaseType "Bone Wand" #"Vile Robe" "Flowing Raiment" "Sacramental Robe" "Feathered Raiment" "Kamasan Tiara" "Ancestral Tiara" "Sekhema Sandals" "Leyline Focus" "Sacred Focus" "Tasalian Focus" "Lunar Amulet" "Solar Amulet" "Gold Amulet" "Azure Amulet"
+	BaseType "Reaping Staff" "Warlord Cuirass" "Tasalian Greaves" #"Vile Robe" "Flowing Raiment" "Sacramental Robe" "Feathered Raiment" "Kamasan Tiara" "Ancestral Tiara" "Sekhema Sandals" "Leyline Focus" "Sacred Focus" "Tasalian Focus" "Lunar Amulet" "Solar Amulet" "Gold Amulet" "Azure Amulet"
 #	Rarity Rare
 #	ItemLevel >= 83
-	UnidentifiedItemTier >= 1
+#	UnidentifiedItemTier >= 1
 	SetFontSize 50
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 225 255
 
 #Chance base
 Show
-	BaseType "Gargantuan Mana Flask" "Utility Belt" "Stocky Mitts"
+	BaseType "Heavy Belt" #"Gargantuan Mana Flask"
 	Rarity Normal
 #	ItemLevel >= 83
 	SetFontSize 60
@@ -562,9 +564,15 @@ Show
 	
 Hide
 	Rarity Normal Magic Rare
-	Class == "Amulets" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Jewels" "One Hand Maces" "Quarterstaves" "Quivers" "Sceptres" "Shields" "Spears" "Staves" "Two Hand Maces" "Wands" "Talismans" "Life Flasks" "Mana Flasks" #"Belts" "Rings"
+	Class == "Amulets" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Jewels" "One Hand Maces" "Quarterstaves" "Quivers" "Sceptres" "Shields"  "Staves" "Two Hand Maces" "Wands" "Talismans" "Life Flasks" "Mana Flasks" "Spears" #"Belts" "Rings"
 	UnidentifiedItemTier <= 1
 	AreaLevel >= 65
+
+Show
+	BaseType "Uncut Support Gem (Level 5)"
+	SetFontSize 30
+	SetTextColor 126 201 187
+	SetBorderColor 126 201 187 150
 
 Hide
 	BaseType "Uncut"
