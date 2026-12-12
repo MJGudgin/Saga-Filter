@@ -127,6 +127,16 @@ Show
 	
 Show
 	Class Currency
+	BaseType "Crimson Iron" "Sanguine Iron" "Sovereign Iron" "Crimson Copper" "Scarlet Hide" "Incurable Hide" "Undying Hide" "Crimson Leather" "Vermilion Gold" "Auric Gold" "Eternal Gold" "Crimson Silver" 
+	"Raw Bloodstone" "Bloodvial of Komaki" "Bloodvial of Eldra" "Bloodvial of Rithva" "Bloodvial of Sevira" "Mark of Silas"
+	SetFontSize 40
+	SetTextColor 208 91 91
+	SetBorderColor 208 91 91 140
+	MinimapIcon 1 Red Circle
+	PlayEffect Red
+	
+Show
+	Class Currency
 	BaseType == "Orb of Annulment"
 	SetFontSize 50
 	SetTextColor 209 187 113
@@ -301,7 +311,7 @@ Show
 	Corrupted False
 	Sockets >= 2
 	Rarity Normal Magic Rare
-	Class == "Boots" "Bucklers" "Foci" "Gloves" "Helmets" "One Hand Maces" "Sceptres" "Shields" "Spears" "Wands"
+	Class == "Boots" "Bucklers" "Foci" "Gloves" "Helmets" "One Hand Maces" "Sceptres" "Tower Shields" "Targes" "Crest Shields" "Spears" "Wands" "Daggers" "Swords"
 	SetBackgroundColor 30 30 30
 	SetBorderColor 250 150 0
 	SetTextColor 250 150 0
@@ -564,7 +574,7 @@ Show
 	
 Hide
 	Rarity Normal Magic Rare
-	Class == "Amulets" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Jewels" "One Hand Maces" "Quarterstaves" "Quivers" "Sceptres" "Shields"  "Staves" "Two Hand Maces" "Wands" "Talismans" "Life Flasks" "Mana Flasks" "Spears" #"Belts" "Rings"
+	Class == "Amulets" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Jewels" "One Hand Maces" "Quarterstaves" "Quivers" "Sceptres" "Tower Shields" "Targes" "Crest Shields"  "Staves" "Two Hand Maces" "Wands" "Talismans" "Life Flasks" "Mana Flasks" "Spears" #"Belts" "Rings"
 	UnidentifiedItemTier <= 1
 	AreaLevel >= 65
 
@@ -586,11 +596,11 @@ Hide
 	
 Hide
 	Rarity Normal Magic Rare
-	Class == "Amulets" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Jewels" "One Hand Maces" "Quarterstaves" "Quivers" "Sceptres" "Shields" "Spears" "Staves" "Two Hand Maces" "Wands" "Talismans" "Life Flasks" "Mana Flasks" #"Belts" "Rings"
+	Class == "Amulets" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Jewels" "One Hand Maces" "Quarterstaves" "Quivers" "Sceptres" "Tower Shields" "Targes" "Crest Shields" "Spears" "Staves" "Two Hand Maces" "Wands" "Talismans" "Life Flasks" "Mana Flasks" #"Belts" "Rings"
 	UnidentifiedItemTier <= 4
 	AreaLevel >= 79
 	
 #Hide
 #	Rarity Normal
-#	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Jewels" "Life Flasks" "Mana Flasks" "One Hand Maces" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Shields" "Spears" "Staves" "Two Hand Maces" "Wands" "Talismans"
+#	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crossbows" "Foci" "Gloves" "Helmets" "Jewels" "Life Flasks" "Mana Flasks" "One Hand Maces" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Tower Shields" "Targes" "Crest Shields" "Spears" "Staves" "Two Hand Maces" "Wands" "Talismans"
 #	AreaLevel >= 25
